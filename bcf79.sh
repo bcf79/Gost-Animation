@@ -33,7 +33,7 @@ cat > ~/.bashrc <<'EOT'
 # ---- SM IMRAN | bcf79 hacker theme ----
 case $- in *i*) ;; *) return ;; esac
 
-export PS1='\[\e[1;32m\]┌──(\[\e[1;31m\]shafin@termux\[\e[1;32m\])-[\[\e[1;36m\]\w\[\e[1;32m\]]\n└─\[\e[1;31m\]#\[\e[0m\] '
+export PS1='\[\e[1;32m\]┌──(\[\e[1;31m\]imran@termux\[\e[1;32m\])-[\[\e[1;36m\]\w\[\e[1;32m\]]\n└─\[\e[1;31m\]#\[\e[0m\] '
 
 alias cls='clear && python ~/bcf79.py -q 2>/dev/null'
 alias banner='python ~/bcf79.py 2>/dev/null'
