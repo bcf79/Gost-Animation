@@ -15,7 +15,7 @@ say "Backing up old .bashrc to ~/.bashrc.bak"
 say "Removing old files"
 rm -f ~/fontx.py ~/GhostX_Hacker.py ~/ghostx_anim.sh ~/x7anim.sh
 
-say "Copying X7Shafin files"
+say "Copying bcf79 files"
 # Looks next to this script first (git clone), then in the Download folder
 SRC="$(cd "$(dirname "$0")" && pwd)"
 for f in bcf79.py gost_anim.sh; do
@@ -36,7 +36,7 @@ case $- in *i*) ;; *) return ;; esac
 export PS1='\[\e[1;32m\]┌──(\[\e[1;31m\]shafin@termux\[\e[1;32m\])-[\[\e[1;36m\]\w\[\e[1;32m\]]\n└─\[\e[1;31m\]#\[\e[0m\] '
 
 alias cls='clear && python ~/X7Shafin.py -q 2>/dev/null'
-alias banner='python ~/X7Shafin.py 2>/dev/null'
+alias banner='python ~/bcf79.py 2>/dev/null'
 alias update='pkg update && pkg upgrade'
 
 [ -f ~/gost_anim.sh ] && source ~/gost_anim.sh
