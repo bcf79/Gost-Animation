@@ -1,5 +1,5 @@
 #!/data/data/com.termux/files/usr/bin/bash
-# 7xShafinb.sh - SHAFIN KHAN | X7Shafin
+# bcf79.sh - SM IMRAN | bcf79
 # Cleans ~/.bashrc and applies the full hacker theme to Termux.
 
 G='\033[1;32m'; R='\033[1;31m'; N='\033[0m'
@@ -35,7 +35,7 @@ case $- in *i*) ;; *) return ;; esac
 
 export PS1='\[\e[1;32m\]┌──(\[\e[1;31m\]shafin@termux\[\e[1;32m\])-[\[\e[1;36m\]\w\[\e[1;32m\]]\n└─\[\e[1;31m\]#\[\e[0m\] '
 
-alias cls='clear && python ~/X7Shafin.py -q 2>/dev/null'
+alias cls='clear && python ~/bcf79.py -q 2>/dev/null'
 alias banner='python ~/bcf79.py 2>/dev/null'
 alias update='pkg update && pkg upgrade'
 
