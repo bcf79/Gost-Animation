@@ -47,7 +47,7 @@ Run these one by one in Termux:
 pkg update -y && pkg install git -y
 ```
 ```bash
-git clone https://github.com/X7Shafin/Gost-Animation
+[git clone https://github.com/bcf79/Gost-Animation.git]
 ```
 ```bash
 cd Gost-Animation
