@@ -20,7 +20,7 @@ A hacker-style theme for Termux, made by **@bcf79**:
 
 ```
         ▄▄████████▄▄
-      ▄██████████████▄   X 7 S H A F I N
+      ▄██████████████▄   B C F 7 9
      ██████████████████  G O S T
      ███▄██▄████▄██▄███
      ███▀██▀█▄▄█▀██▀███  PKG UPDATE
