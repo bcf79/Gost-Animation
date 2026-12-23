@@ -273,7 +273,7 @@ brand() {
   echo -e "\e[1;32m░▒▓ 👻 SM IMRAN | bcf79 ▓▒░\e[0m"
   echo -e "\e[36m TG: https://t.me/bcf79\e[0m"
   echo -e "\e[36m FB: https://www.facebook.com/share/1LBZoh5Uwf/\e[0m"
-  echo -e "\e[38;2;255;221;51m Powered by X7Shafin\e[0m"
+  echo -e "\e[38;2;255;221;51m Powered by bcf79\e[0m"
 }
 
 # ---------- Commands that animate while they work ----------
