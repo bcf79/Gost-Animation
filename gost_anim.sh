@@ -153,7 +153,7 @@ _x7_draw() {
   (( i % 5 == 0 )) && sh='  '
   printf '\e[9A'
   printf '%s\e[K\n' "        ${G1}▄▄████████▄▄${N}"
-  printf '%s\e[K\n' "      ${G1}▄██████████████▄${N}   ${CY}X 7 S H A F I N${N}"
+  printf '%s\e[K\n' "      ${G1}▄██████████████▄${N}   ${CY}B C F 7 9${N}"
   printf '%s\e[K\n' "     ${sh}${G1}██████████████████${N}  ${MG}G O S T${N}"
   printf '%s\e[K\n' "     ${G1}███${eye}▄██▄${G1}████${eye}▄██▄${G1}███${N}"
   printf '%s\e[K\n' "     ${G1}███${eye}▀██▀${G1}█▄▄█${eye}▀██▀${G1}███${N}  ${WH}${msg}${N}"
